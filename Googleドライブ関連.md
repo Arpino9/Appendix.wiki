@@ -10,5 +10,5 @@
 <a href="https://docs.google.com/spreadsheets/d/1y9S7CaM90y68PDjpp1-cl1r2_0XHJFnxkm3cKXiZrT8/edit?usp=sharing">チートシート</a>
 
 ### タスク一覧
-<p><a href="https://github.com/Arpino9/GetTasks">Googleカレンダータスク取得</a>で使う出力先のシートです。<br>
-<a href="https://docs.google.com/spreadsheets/d/1tc5uFTh09PBVVnV2OYmGZ3svY6C-6SwCAF6KIUO8l9c/edit?usp=sharing">タスク一覧</a></p>
+<p><a href="https://github.com/Arpino9/GetTasks">Googleカレンダータスク取得</a>で使う出力先のシートです。</p>
+<a href="https://docs.google.com/spreadsheets/d/1tc5uFTh09PBVVnV2OYmGZ3svY6C-6SwCAF6KIUO8l9c/edit?usp=sharing">タスク一覧</a>
