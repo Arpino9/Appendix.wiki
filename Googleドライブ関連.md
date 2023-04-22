@@ -12,3 +12,8 @@
 ### タスク一覧
 <p><a href="https://github.com/Arpino9/GetTasks">Googleカレンダータスク取得</a>で使う出力先のシートです。</p>
 <a href="https://docs.google.com/spreadsheets/d/1tc5uFTh09PBVVnV2OYmGZ3svY6C-6SwCAF6KIUO8l9c/edit?usp=sharing">タスク一覧</a>
+
+
+### 仕事登録用
+<p><a href="https://github.com/Arpino9/SheduleWorkPlan">勤怠登録用スクリプト</a>で使う出力先のシートです。</p>
+<a href="https://docs.google.com/spreadsheets/d/13-jcxou0yR-iPLg2h5rdNQWbclOkXRMElN6qtUd-1Jg/edit?usp=sharing">仕事登録用</a>
