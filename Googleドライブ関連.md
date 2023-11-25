@@ -13,3 +13,8 @@
 <p>午後試験のチェックシートのテンプレート。<br>
 応用情報の午後試験の備忘録用に作りました。もちろん他の試験にも利用できます</p>
 <a href="https://docs.google.com/spreadsheets/d/1vjf4uGRkan4OONdYZluuewSVEuUFk6WD12xr8N23RT0/edit?usp=sharing">午後試験チェックシート</a>
+
+### カレンダー
+<p>年間計画、月別(1週区切)、年間(縦)、月別(横)のカレンダー。<br>
+目的に応じて使い分けることができます。</p>
+<a href="https://docs.google.com/spreadsheets/d/1zoJCD_eO4RA70RafjFQbsN15-ZvLwH6qUpcFrclgQIE/edit#gid=596261121">カレンダー</a>
